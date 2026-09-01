@@ -1,0 +1,8 @@
+{
+    "name": "medium-clone",
+    "dockerComposeFile": "../compose.yml",
+    "service": "app",
+    "workspaceFolder": "/app",
+    "shutdownAction": "stopCompose",
+    "forwardPorts": [3000]
+}
